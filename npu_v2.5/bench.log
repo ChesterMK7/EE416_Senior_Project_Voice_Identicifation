@@ -1,0 +1,62 @@
+21:03:46.851 +  0.982s  Loading speaker embedding model (WeSpeaker resnet34-lm, float, cpu; features: kaldi-native-fbank)...
+21:03:47.767 +  0.916s  Active providers: CPUExecutionProvider
+21:03:47.767 +  0.000s  Model loaded.
+21:05:10.651 + 82.884s  Loading speaker embedding model (WeSpeaker resnet34-lm, int8, NPU; features: kaldi-native-fbank)...
+21:05:13.620 +  2.968s  Active providers: VSINPUExecutionProvider, CPUExecutionProvider
+21:05:13.620 +  0.000s  Fixed input: 300 frames (~3.0 s); longer clips are split into overlapping chunks.
+21:05:16.474 +  2.854s  NPU speed check: 951 ms per 300-frame window
+21:05:16.474 +  0.000s  WARNING: that is slow for the NPU (over 400 ms), so many ops are probably running on the CPU. Run `voice_id.py bench` to see which, and try `voice_id.py tune --per-tensor`.
+21:05:16.474 +  0.000s  Model loaded.
+[1;31m2026-11-06 21:05:38.069134509 [E:onnxruntime:, inference_session.cc:1990 Initialize] Conflicting session configuration: explicitly added the CPU EP to the session, but also disabled fallback to the CPU EP via session configuration options.[m
+21:05:41.470 + 24.996s  Loading text-to-speech voice (vits-piper-en_US-amy-low)...
+21:05:54.512 + 13.042s  Voice loaded.
+21:06:13.279 + 18.766s  Speech-to-text: auto -> citrinet-512
+21:06:13.284 +  0.006s  Loading speech-to-text model (citrinet-512, int8, NPU)...
+[0;93m2026-11-06 21:06:14.575945053 [W:onnxruntime:Default, vsinpu_ep_graph.cc:82 SupportedOp] Fallback unsupported op (node_unit) Where  to cpu.[m
+[0;93m2026-11-06 21:06:14.582844832 [W:onnxruntime:Default, vsinpu_ep_graph.cc:82 SupportedOp] Fallback unsupported op (node_unit) ReduceSum  to cpu.[m
+[0;93m2026-11-06 21:06:14.644765166 [W:onnxruntime:Default, vsinpu_ep_graph.cc:82 SupportedOp] Fallback unsupported op (node_unit) Where  to cpu.[m
+[0;93m2026-11-06 21:06:14.651264567 [W:onnxruntime:Default, vsinpu_ep_graph.cc:82 SupportedOp] Fallback unsupported op (node_unit) ReduceSum  to cpu.[m
+[0;93m2026-11-06 21:06:14.716502376 [W:onnxruntime:Default, vsinpu_ep_graph.cc:82 SupportedOp] Fallback unsupported op (node_unit) Where  to cpu.[m
+[0;93m2026-11-06 21:06:14.723550306 [W:onnxruntime:Default, vsinpu_ep_graph.cc:82 SupportedOp] Fallback unsupported op (node_unit) ReduceSum  to cpu.[m
+[0;93m2026-11-06 21:06:14.789020243 [W:onnxruntime:Default, vsinpu_ep_graph.cc:82 SupportedOp] Fallback unsupported op (node_unit) Where  to cpu.[m
+[0;93m2026-11-06 21:06:14.796184874 [W:onnxruntime:Default, vsinpu_ep_graph.cc:82 SupportedOp] Fallback unsupported op (node_unit) ReduceSum  to cpu.[m
+[0;93m2026-11-06 21:06:14.861577110 [W:onnxruntime:Default, vsinpu_ep_graph.cc:82 SupportedOp] Fallback unsupported op (node_unit) Where  to cpu.[m
+[0;93m2026-11-06 21:06:14.868395138 [W:onnxruntime:Default, vsinpu_ep_graph.cc:82 SupportedOp] Fallback unsupported op (node_unit) ReduceSum  to cpu.[m
+[0;93m2026-11-06 21:06:14.934771007 [W:onnxruntime:Default, vsinpu_ep_graph.cc:82 SupportedOp] Fallback unsupported op (node_unit) Where  to cpu.[m
+[0;93m2026-11-06 21:06:14.941920712 [W:onnxruntime:Default, vsinpu_ep_graph.cc:82 SupportedOp] Fallback unsupported op (node_unit) ReduceSum  to cpu.[m
+[0;93m2026-11-06 21:06:15.008173355 [W:onnxruntime:Default, vsinpu_ep_graph.cc:82 SupportedOp] Fallback unsupported op (node_unit) Where  to cpu.[m
+[0;93m2026-11-06 21:06:15.015314361 [W:onnxruntime:Default, vsinpu_ep_graph.cc:82 SupportedOp] Fallback unsupported op (node_unit) ReduceSum  to cpu.[m
+[0;93m2026-11-06 21:06:15.085970616 [W:onnxruntime:Default, vsinpu_ep_graph.cc:82 SupportedOp] Fallback unsupported op (node_unit) Where  to cpu.[m
+[0;93m2026-11-06 21:06:15.093525350 [W:onnxruntime:Default, vsinpu_ep_graph.cc:82 SupportedOp] Fallback unsupported op (node_unit) ReduceSum  to cpu.[m
+[0;93m2026-11-06 21:06:15.160724653 [W:onnxruntime:Default, vsinpu_ep_graph.cc:82 SupportedOp] Fallback unsupported op (node_unit) Where  to cpu.[m
+[0;93m2026-11-06 21:06:15.167986410 [W:onnxruntime:Default, vsinpu_ep_graph.cc:82 SupportedOp] Fallback unsupported op (node_unit) ReduceSum  to cpu.[m
+[0;93m2026-11-06 21:06:15.234832285 [W:onnxruntime:Default, vsinpu_ep_graph.cc:82 SupportedOp] Fallback unsupported op (node_unit) Where  to cpu.[m
+[0;93m2026-11-06 21:06:15.242082817 [W:onnxruntime:Default, vsinpu_ep_graph.cc:82 SupportedOp] Fallback unsupported op (node_unit) ReduceSum  to cpu.[m
+[0;93m2026-11-06 21:06:15.310729555 [W:onnxruntime:Default, vsinpu_ep_graph.cc:82 SupportedOp] Fallback unsupported op (node_unit) Where  to cpu.[m
+[0;93m2026-11-06 21:06:15.317920487 [W:onnxruntime:Default, vsinpu_ep_graph.cc:82 SupportedOp] Fallback unsupported op (node_unit) ReduceSum  to cpu.[m
+[0;93m2026-11-06 21:06:15.384962988 [W:onnxruntime:Default, vsinpu_ep_graph.cc:82 SupportedOp] Fallback unsupported op (node_unit) Where  to cpu.[m
+[0;93m2026-11-06 21:06:15.392268846 [W:onnxruntime:Default, vsinpu_ep_graph.cc:82 SupportedOp] Fallback unsupported op (node_unit) ReduceSum  to cpu.[m
+[0;93m2026-11-06 21:06:15.459437273 [W:onnxruntime:Default, vsinpu_ep_graph.cc:82 SupportedOp] Fallback unsupported op (node_unit) Where  to cpu.[m
+[0;93m2026-11-06 21:06:15.466677830 [W:onnxruntime:Default, vsinpu_ep_graph.cc:82 SupportedOp] Fallback unsupported op (node_unit) ReduceSum  to cpu.[m
+[0;93m2026-11-06 21:06:15.533632680 [W:onnxruntime:Default, vsinpu_ep_graph.cc:82 SupportedOp] Fallback unsupported op (node_unit) Where  to cpu.[m
+[0;93m2026-11-06 21:06:15.540902163 [W:onnxruntime:Default, vsinpu_ep_graph.cc:82 SupportedOp] Fallback unsupported op (node_unit) ReduceSum  to cpu.[m
+[0;93m2026-11-06 21:06:15.608840996 [W:onnxruntime:Default, vsinpu_ep_graph.cc:82 SupportedOp] Fallback unsupported op (node_unit) Where  to cpu.[m
+[0;93m2026-11-06 21:06:15.616157103 [W:onnxruntime:Default, vsinpu_ep_graph.cc:82 SupportedOp] Fallback unsupported op (node_unit) ReduceSum  to cpu.[m
+[0;93m2026-11-06 21:06:15.683369381 [W:onnxruntime:Default, vsinpu_ep_graph.cc:82 SupportedOp] Fallback unsupported op (node_unit) Where  to cpu.[m
+[0;93m2026-11-06 21:06:15.690644388 [W:onnxruntime:Default, vsinpu_ep_graph.cc:82 SupportedOp] Fallback unsupported op (node_unit) ReduceSum  to cpu.[m
+[0;93m2026-11-06 21:06:15.758053842 [W:onnxruntime:Default, vsinpu_ep_graph.cc:82 SupportedOp] Fallback unsupported op (node_unit) Where  to cpu.[m
+[0;93m2026-11-06 21:06:15.765329775 [W:onnxruntime:Default, vsinpu_ep_graph.cc:82 SupportedOp] Fallback unsupported op (node_unit) ReduceSum  to cpu.[m
+[0;93m2026-11-06 21:06:15.833052306 [W:onnxruntime:Default, vsinpu_ep_graph.cc:82 SupportedOp] Fallback unsupported op (node_unit) Where  to cpu.[m
+[0;93m2026-11-06 21:06:15.840462139 [W:onnxruntime:Default, vsinpu_ep_graph.cc:82 SupportedOp] Fallback unsupported op (node_unit) ReduceSum  to cpu.[m
+[0;93m2026-11-06 21:06:15.908069845 [W:onnxruntime:Default, vsinpu_ep_graph.cc:82 SupportedOp] Fallback unsupported op (node_unit) Where  to cpu.[m
+[0;93m2026-11-06 21:06:15.915397828 [W:onnxruntime:Default, vsinpu_ep_graph.cc:82 SupportedOp] Fallback unsupported op (node_unit) ReduceSum  to cpu.[m
+[0;93m2026-11-06 21:06:15.982875957 [W:onnxruntime:Default, vsinpu_ep_graph.cc:82 SupportedOp] Fallback unsupported op (node_unit) Where  to cpu.[m
+[0;93m2026-11-06 21:06:15.990181240 [W:onnxruntime:Default, vsinpu_ep_graph.cc:82 SupportedOp] Fallback unsupported op (node_unit) ReduceSum  to cpu.[m
+[0;93m2026-11-06 21:06:16.058039950 [W:onnxruntime:Default, vsinpu_ep_graph.cc:82 SupportedOp] Fallback unsupported op (node_unit) Where  to cpu.[m
+[0;93m2026-11-06 21:06:16.065676910 [W:onnxruntime:Default, vsinpu_ep_graph.cc:82 SupportedOp] Fallback unsupported op (node_unit) ReduceSum  to cpu.[m
+[0;93m2026-11-06 21:06:16.133260643 [W:onnxruntime:Default, vsinpu_ep_graph.cc:82 SupportedOp] Fallback unsupported op (node_unit) Where  to cpu.[m
+[0;93m2026-11-06 21:06:16.140795978 [W:onnxruntime:Default, vsinpu_ep_graph.cc:82 SupportedOp] Fallback unsupported op (node_unit) ReduceSum  to cpu.[m
+[0;93m2026-11-06 21:06:16.179823210 [W:onnxruntime:Default, vsinpu_ep_graph.cc:82 SupportedOp] Fallback unsupported op (node_unit) Where  to cpu.[m
+[0;93m2026-11-06 21:06:16.187149693 [W:onnxruntime:Default, vsinpu_ep_graph.cc:82 SupportedOp] Fallback unsupported op (node_unit) ReduceSum  to cpu.[m
+[0;93m2026-11-06 21:06:16.223515480 [W:onnxruntime:Default, vsinpu_ep_graph.cc:82 SupportedOp] Fallback unsupported op (node_unit) LogSoftmax  to cpu.[m
+[0;93m2026-11-06 21:06:16.233761911 [W:onnxruntime:Default, vsinpu_execution_provider.cc:168 GetCapability] VSINPUExecutionProvider::GetCapability, number of partitions supported by VSINPU: 47; number of nodes in the graph: 1807; number of nodes supported by VSINPU: 1760[m

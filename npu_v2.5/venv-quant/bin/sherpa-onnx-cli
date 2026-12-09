@@ -1,0 +1,6 @@
+#!/usr/local/npu_v2.5/venv-quant/bin/python
+import sys
+from sherpa_onnx.cli import cli
+if __name__ == '__main__':
+    sys.argv[0] = sys.argv[0].removesuffix('.exe')
+    sys.exit(cli())

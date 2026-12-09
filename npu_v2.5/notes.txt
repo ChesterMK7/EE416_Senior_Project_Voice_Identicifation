@@ -1,0 +1,12 @@
+allowed and Good are wrong
+
+"Guide: Hello Brendan. I'll help you set up your voice. I'll say a sentence and you repeat it in your normal voice. There are five, and it takes about two minutes."
+not  using string combining
+
+The scentences were not qunatized before first run
+
+cant get stt to run on npu yet
+
+add a confirm start listeing to the test phase for spoken
+
+add a confirm and trainfing tts to say name on confirm name in speak

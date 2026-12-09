@@ -1,0 +1,10 @@
+nohup: ignoring input
+20:36:51.356 + 42.472s  Quantizing speech-to-text to int8 (a few minutes)...
+20:42:27.490 +336.134s  Loading text-to-speech voice (vits-piper-en_US-amy-low)...
+/project/sherpa-onnx/csrc/offline-tts-vits-impl.h:Tokenize:321 phoneme_codepoints is empty, no lexicon, and no frontend available. Please provide phoneme_codepoints via GenerationConfig or a lexicon via --vits-lexicon.
+/project/sherpa-onnx/csrc/offline-tts-vits-impl.h:Generate:112 Failed to convert 'ok' to token IDs
+STT: 30 calibration windows from 30 files
+STT: wrote model_npu.onnx (38.0 MB)
+STT: int8 transcript identical to float on 22 of 30 clips (differences are usually one word; check with `test`)
+STT: use it with --stt-model citrinet-512
+TTS: Could not load voice 'vits-piper-en_US-amy-low': it loaded but produces no audio (a sherpa-onnx version that can't phonemize this voice? try: pip install 'sherpa-onnx<2')

@@ -1,0 +1,13 @@
+nohup: ignoring input
+20:43:34.393 +  3.493s  Loading text-to-speech voice (vits-piper-en_US-amy-low)...
+20:43:47.856 + 13.463s  Voice loaded.
+20:43:47.970 +  0.114s  Splitting the voice into front + decoder...
+[0;93m2026-11-06 20:47:53.872667786 [W:onnxruntime:, graph.cc:109 MergeShapeInfo] Error merging shape info for output. '/dec/Tanh_output_0' source:{1,1,12288} target:{}. Falling back to lenient merge.[m
+20:48:38.790 +290.821s  Quantizing the decoder to int8...
+[0;93m2026-11-06 20:48:39.359924953 [W:onnxruntime:, graph.cc:109 MergeShapeInfo] Error merging shape info for output. '/dec/Tanh_output_0' source:{1,1,12288} target:{}. Falling back to lenient merge.[m
+[0;93m2026-11-06 20:49:03.997409303 [W:onnxruntime:, graph.cc:109 MergeShapeInfo] Error merging shape info for output. '/dec/Tanh_output_0' source:{1,1,12288} target:{}. Falling back to lenient merge.[m
+[0;93m2026-11-06 20:49:04.843287956 [W:onnxruntime:, graph.cc:109 MergeShapeInfo] Error merging shape info for output. '/dec/Tanh_output_0' source:{1,1,12288} target:{}. Falling back to lenient merge.[m
+TTS: 30 calibration windows from 15 sentences
+TTS: decoder 6.7 MB -> 1.7 MB
+TTS: int8 vs float decoder on 6 unseen sentences: SNR mean 12.3 dB, min 10.6 dB (a rough guide only: listen to the two WAVs below)
+TTS: listen to /usr/local/npu_v2.5/pretrained_models/piper/vits-piper-en_US-amy-low/tts_float.wav and /usr/local/npu_v2.5/pretrained_models/piper/vits-piper-en_US-amy-low/tts_int8.wav. If the int8 one is too noisy set USE_NPU_TTS = False in config.py.

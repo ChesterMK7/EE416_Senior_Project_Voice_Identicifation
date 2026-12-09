@@ -1,0 +1,40 @@
+onnxruntime 1.19.2, providers: ['VSINPUExecutionProvider', 'XnnpackExecutionProvider', 'CPUExecutionProvider']
+
+20:36:47.097 +  0.932s  Loading speaker embedding model (WeSpeaker resnet34-lm, float, cpu; features: kaldi-native-fbank)...
+20:36:48.028 +  0.931s  Active providers: CPUExecutionProvider
+20:36:48.029 +  0.000s  Model loaded.
+[cpu] 300 frames: median 3936.8 ms, min 3923.7 ms over 20 runs
+
+20:38:11.090 + 83.062s  Loading speaker embedding model (WeSpeaker resnet34-lm, int8, NPU; features: kaldi-native-fbank)...
+20:38:11.915 +  0.824s  Active providers: VSINPUExecutionProvider, CPUExecutionProvider
+20:38:11.915 +  0.000s  Fixed input: 300 frames (~3.0 s); longer clips are split into overlapping chunks.
+20:38:12.091 +  0.176s  NPU speed check: 55 ms per 300-frame window
+20:38:12.091 +  0.000s  Model loaded.
+[npu] 300 frames: median 54.7 ms, min 54.5 ms over 20 runs
+[npu] coverage: the provider reported nothing (everything supported, or no log)
+
+[features] fbank for a 4 s clip (kaldi-native-fbank): median 78.5 ms
+
+[vad] per 100 ms block: median 11.59 ms
+
+20:38:17.010 +  4.919s  Loading text-to-speech voice (vits-piper-en_US-amy-low)...
+2026-11-20 20:38:17.273644317 [W:onnxruntime:Default, vsinpu_ep_graph.cc:82 SupportedOp] Fallback unsupported op (node_unit) ConvTranspose  to cpu.
+2026-11-20 20:38:17.275774211 [W:onnxruntime:Default, vsinpu_ep_graph.cc:82 SupportedOp] Fallback unsupported op (node_unit) ConvTranspose  to cpu.
+2026-11-20 20:38:17.277952780 [W:onnxruntime:Default, vsinpu_ep_graph.cc:82 SupportedOp] Fallback unsupported op (node_unit) ConvTranspose  to cpu.
+2026-11-20 20:38:17.281531853 [W:onnxruntime:Default, vsinpu_execution_provider.cc:168 GetCapability] VSINPUExecutionProvider::GetCapability, number of partitions supported by VSINPU: 4; number of nodes in the graph: 121; number of nodes supported by VSINPU: 118
+20:38:30.157 + 13.147s  Text-to-speech: split voice, vocoder on the NPU.
+20:38:30.157 +  0.000s  Voice loaded.
+2026-11-20 20:38:30.195628157 [W:onnxruntime:, graph.cc:109 MergeShapeInfo] Error merging shape info for output. '/dec/Tanh_output_0' source:{1,1,12288} target:{}. Falling back to lenient merge.
+[tts] vocoder on the NPU: 118 of 121 nodes on the NPU, in 4 pieces; falling back to the CPU: ConvTranspose x3 (only config.TTS_INT8_STAGES are int8, so some float ops are expected)
+[tts] 2.45 s of speech: generated in median 6761 ms (real-time factor 2.76); made on the spot, sound starts after 6761 ms and is done after 9.21 s
+
+[tts] welcome: 'Access granted. Welcome, Mary Ann.' plays for 2.84 s; as pieces a new person costs 2655 ms to make (name only), and joining the clips takes 0.09 ms
+[tts]   synthesize the whole line every time   sound starts after  7897 ms, plays 2.64 s, done after 10.54 s
+[tts]   returning person (all clips cached)    sound starts after   3.4 ms, plays 2.84 s, done after 2.84 s   (2338x sooner, 7.69 s less overall)
+[tts]   new person (only the name is made)     sound starts after  2664 ms, plays 2.84 s, done after 5.50 s   (3x sooner, 5.03 s less overall)
+
+20:40:15.302 +105.145s  Loading speech-to-text model (citrinet-512, int8, cpu)...
+20:40:18.701 +  3.399s  Speech model loaded.
+[stt] 4.45 s clip, citrinet-512: median 1439 ms, heard: 'please say, open sesame, let me in.'
+
+20:40:26.000 +  7.299s  bench done

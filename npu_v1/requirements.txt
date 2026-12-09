@@ -1,0 +1,4 @@
+# Core. On an STM32MP2, setup.sh leaves onnxruntime out and uses ST's build (it has the NPU provider).
+numpy
+sounddevice
+onnxruntime
